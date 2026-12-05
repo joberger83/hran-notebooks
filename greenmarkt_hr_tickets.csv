@@ -1,0 +1,493 @@
+ticket_id;eingangsdatum;kanal;region;betreff;beschreibung;kategorie
+T00243;2025-09-11;E-Mail;West;Fortbildung genehmigen lassen;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00061;2025-11-30;Telefonnotiz;Ost;Urlaubstage übertragen;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00217;2025-11-30;E-Mail;Mitte;Vertragsunterlagen fehlen;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00160;2025-05-22;Telefonnotiz;West;Frage zum Einstellungsprozess;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00052;2025-10-25;E-Mail;Mitte;Sonderurlaub beantragen;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00194;2025-11-20;Telefonnotiz;Süd;Zusage noch nicht erhalten;Für meine neue Stelle in Süd fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00465;2025-06-14;Mitarbeiterportal;Zentrale;Drucker in der Filiale defekt;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00341;2025-10-14;Mitarbeiterportal;Zentrale;Meldebescheinigung zur Sozialversicherung;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00014;2025-06-26;Telefonnotiz;Süd;Abwesenheit im August;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00391;2025-12-05;Mitarbeiterportal;Zentrale;Neue Zugangskarte beantragen;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00262;2025-06-07;Mitarbeiterportal;Mitte;Mentoring-Programm;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00066;2025-10-12;Mitarbeiterportal;West;Überstunden abbauen;Für den Umzug am 7.07. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00319;2025-10-30;Telefonnotiz;Ost;Namensänderung nach Heirat;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00083;2025-05-29;E-Mail;Mitte;Frage zur betrieblichen Altersvorsorge;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00483;2025-06-04;Chat;Nord;Sonderurlaub Umzug wegen neuer Stelle;Für den Umzug wegen meiner internen Versetzung nach Nord bräuchte ich zwei Tage Sonderurlaub.;Time & Absence
+T00240;2025-02-10;Mitarbeiterportal;Ost;Frage zum Weiterbildungsbudget;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00307;2025-05-22;Chat;Nord;Anmeldung Schulung Januar;Ich interessiere mich für das Mentoring-Programm, wie kann ich mich dafür bewerben?;Learning & Development
+T00033;2025-11-30;Chat;Nord;Elternzeit anmelden;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00249;2025-06-07;Mitarbeiterportal;West;Fortbildung genehmigen lassen;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00237;2025-04-07;Mitarbeiterportal;Nord;Seminar stornieren;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00490;2025-11-09;Telefonnotiz;Mitte;Fehlerhafte Sozialversicherungsnummer;In meiner Gehaltsabrechnung ist eine falsche Sozialversicherungsnummer hinterlegt.;Employee Data & Documents
+T00322;2025-12-03;Mitarbeiterportal;Zentrale;Namensänderung nach Heirat;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00395;2025-12-30;Telefonnotiz;Nord;VPN-Zugang funktioniert nicht;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00306;2025-09-14;Chat;West;Frage zu internen Trainings;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00297;2025-08-28;Mitarbeiterportal;Ost;Zertifikat für Kurs anfordern;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00458;2025-12-30;E-Mail;Ost;Software-Lizenz beantragen;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00148;2025-08-29;Mitarbeiterportal;West;Frage zu Sozialleistungen;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00238;2025-02-03;Telefonnotiz;Ost;Zertifikat für Kurs anfordern;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00116;2025-08-01;Chat;Nord;Bonuszahlung nicht erhalten;Auf der Abrechnung April stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00463;2025-03-13;E-Mail;Nord;Diensthandy beantragen;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00165;2025-01-06;E-Mail;Mitte;Frage zum Einstellungsprozess;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00452;2025-01-11;Chat;Mitte;Neue Zugangskarte beantragen;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00487;2025-04-29;Mitarbeiterportal;Mitte;Zugangskarte nach Namensänderung;Nach meiner Namensänderung durch Heirat funktioniert meine Zugangskarte nicht mehr richtig.;Workplace & IT Support
+T00189;2025-12-16;Chat;Zentrale;Unterlagen für neue Stelle;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00115;2025-11-06;Chat;Ost;Bonuszahlung nicht erhalten;In meiner Abrechnung für Februar fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00091;2025-03-14;Telefonnotiz;Nord;Frage zur Gehaltsabrechnung März;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00424;2025-07-05;Telefonnotiz;West;Laptop defekt;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00360;2025-05-16;Telefonnotiz;Zentrale;Kopie des Arbeitsvertrags;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00257;2025-10-30;Chat;Zentrale;Weiterbildung außerhalb der Arbeitszeit;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00239;2025-08-30;Telefonnotiz;Süd;Seminar stornieren;Ich muss die Schulung am 16.04. leider absagen, wie storniere ich das?;Learning & Development
+T00218;2025-01-02;E-Mail;West;Zusage noch nicht erhalten;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00409;2025-07-28;Chat;Nord;VPN-Zugang funktioniert nicht;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00254;2025-03-16;Mitarbeiterportal;Süd;Zertifikat für Kurs anfordern;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00372;2025-04-04;E-Mail;Nord;Änderung Notfallkontakt;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00121;2025-06-20;Mitarbeiterportal;Zentrale;Fehler in der Lohnabrechnung;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00482;2025-03-10;Mitarbeiterportal;Ost;Fehlende Zulage nach Onboarding;Seit meinem Start vor zwei Monaten fehlt mir die Filialzulage in der Abrechnung.;Payroll & Benefits
+T00233;2025-03-30;Telefonnotiz;Ost;Vertragsunterlagen fehlen;Wie lange dauert bei uns die Probezeit, und wann findet das Feedbackgespräch statt?;Recruiting & Onboarding
+T00294;2025-02-22;Telefonnotiz;Süd;Frage zu internen Trainings;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00406;2025-05-30;Mitarbeiterportal;Ost;E-Mail-Postfach voll;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00448;2025-06-10;Telefonnotiz;Mitte;Laptop defekt;Der Drucker in unserer Filiale in Mitte ist seit Tagen defekt.;Workplace & IT Support
+T00475;2025-10-23;Mitarbeiterportal;Ost;Frage zur Kündigungsfrist;Ich überlege zu kündigen und wollte fragen, welche Kündigungsfrist laut meinem Vertrag für mich gilt.;Employee Data & Documents
+T00439;2025-10-15;E-Mail;Mitte;Drucker in der Filiale defekt;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00354;2025-09-07;E-Mail;Mitte;Gehaltsbescheinigung benötigt;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00358;2025-10-15;Mitarbeiterportal;West;Gehaltsbescheinigung benötigt;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00426;2025-08-23;Chat;Ost;Drucker in der Filiale defekt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00437;2025-08-06;Telefonnotiz;Zentrale;Diensthandy beantragen;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00245;2025-03-22;E-Mail;Nord;Sprachkurs beantragen;Ich möchte mich für die Schulung im November anmelden, ist noch ein Platz frei?;Learning & Development
+T00431;2025-10-16;Telefonnotiz;Nord;E-Mail-Postfach voll;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00434;2025-04-15;Mitarbeiterportal;Mitte;E-Mail-Postfach voll;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00348;2025-03-18;Chat;Zentrale;Kopie des Arbeitsvertrags;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00133;2025-03-12;Mitarbeiterportal;Ost;Vermögenswirksame Leistungen;In meiner Abrechnung für September fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00206;2025-08-26;Chat;Nord;Frage zum Bewerbungsstatus;Kann mein Starttermin um zwei Wochen nach hinten verschoben werden?;Recruiting & Onboarding
+T00259;2025-09-06;Mitarbeiterportal;West;Sprachkurs beantragen;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00323;2025-11-25;Chat;Süd;Meldebescheinigung zur Sozialversicherung;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00293;2025-05-21;Mitarbeiterportal;Ost;Anmeldung Schulung Dezember;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00031;2025-12-17;Telefonnotiz;Zentrale;Abwesenheit im Juni;Meine Überstunden aus dem letzten Quartal möchte ich als freie Tage nehmen, geht das?;Time & Absence
+T00244;2025-08-13;Chat;Ost;Fortbildung genehmigen lassen;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00419;2025-04-17;E-Mail;Nord;Neue Zugangskarte beantragen;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00032;2025-09-05;Mitarbeiterportal;West;Krankmeldung;Ich möchte vom 5.01. bis 12.01. Urlaub nehmen. Passt das im System?;Time & Absence
+T00467;2025-08-15;E-Mail;West;Neue Zugangskarte beantragen;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00053;2025-02-15;Telefonnotiz;Süd;Krankmeldung;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00469;2025-12-30;E-Mail;Mitte;Gehalt während Urlaub falsch;Mein Gehalt für den Monat, in dem ich drei Wochen Urlaub hatte, wurde niedriger berechnet als sonst. Ist das normal oder ein Fehler?;Payroll & Benefits
+T00264;2025-10-29;E-Mail;Nord;Anmeldung Schulung November;Ich interessiere mich für das Mentoring-Programm, wie kann ich mich dafür bewerben?;Learning & Development
+T00146;2025-12-02;Telefonnotiz;Ost;Kinderzulage beantragen;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00102;2025-12-16;Mitarbeiterportal;Süd;Vermögenswirksame Leistungen;In meiner Abrechnung für Februar fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00057;2025-07-20;E-Mail;West;Urlaubsantrag Juni;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00222;2025-05-15;Chat;Mitte;Einarbeitungsplan erster Monat;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00003;2025-07-22;Chat;West;Krankmeldung;Ich brauche für 13 Sonderurlaub, meine Schwester heiratet an diesem Tag.;Time & Absence
+T00059;2025-10-29;Mitarbeiterportal;Nord;Elternzeit anmelden;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00342;2025-07-22;E-Mail;Zentrale;Namensänderung nach Heirat;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00477;2025-11-11;E-Mail;Nord;Krankmeldung und Gehaltsfortzahlung;Wie lange bekomme ich bei einer längeren Krankschreibung noch mein volles Gehalt weiter?;Time & Absence
+T00410;2025-05-30;Mitarbeiterportal;Mitte;E-Mail-Postfach voll;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00491;2025-12-15;Mitarbeiterportal;Mitte;Passwortproblem beim Urlaubsantrag;Ich wollte online einen Urlaubsantrag stellen, komme aber nicht ins Portal, mein Passwort wird abgelehnt.;Workplace & IT Support
+T00075;2025-08-23;Telefonnotiz;West;Frage zur Gleitzeit;Für den Umzug am 12.10. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00317;2025-04-12;Mitarbeiterportal;West;Adressänderung mitteilen;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00090;2025-12-08;Chat;Zentrale;Vermögenswirksame Leistungen;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00403;2025-10-06;Mitarbeiterportal;Ost;Software-Lizenz beantragen;Der Drucker in unserer Filiale in Ost ist seit Tagen defekt.;Workplace & IT Support
+T00454;2025-07-05;Mitarbeiterportal;West;Diensthandy beantragen;Der Drucker in unserer Filiale in West ist seit Tagen defekt.;Workplace & IT Support
+T00081;2025-03-14;Chat;Mitte;Abrechnung Fahrtkosten;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00221;2025-12-20;Mitarbeiterportal;West;Referenzschreiben angefordert;Für meine neue Stelle in West fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00027;2025-06-06;E-Mail;Zentrale;Frage zur Gleitzeit;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00166;2025-12-16;Telefonnotiz;Zentrale;Onboarding-Plan erhalten;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00461;2025-11-22;Mitarbeiterportal;Süd;Software-Lizenz beantragen;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00351;2025-04-09;Telefonnotiz;Süd;Adressänderung mitteilen;Für den Kindergeldantrag brauche ich eine Arbeitgeberbescheinigung.;Employee Data & Documents
+T00442;2025-01-04;E-Mail;Süd;Laptop defekt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00228;2025-08-15;E-Mail;Nord;Frage zur Probezeit;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00119;2025-04-12;Telefonnotiz;Süd;Nachzahlung Überstunden;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00051;2025-10-29;Telefonnotiz;Süd;Elternzeit anmelden;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00201;2025-04-16;Mitarbeiterportal;West;Zusage noch nicht erhalten;Kann mein Starttermin um zwei Wochen nach hinten verschoben werden?;Recruiting & Onboarding
+T00015;2025-12-05;E-Mail;Ost;Überstunden abbauen;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00214;2025-02-26;E-Mail;Mitte;Onboarding-Plan erhalten;Für meine neue Stelle in Mitte fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00394;2025-12-24;Chat;Nord;Zugang zum Mitarbeiterportal fehlt;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00446;2025-02-08;Chat;Mitte;Diensthandy beantragen;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00004;2025-11-05;E-Mail;Zentrale;Frage zur Gleitzeit;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00456;2025-06-12;E-Mail;Ost;Neue Zugangskarte beantragen;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00060;2025-03-07;E-Mail;Zentrale;Krankmeldung;Meine Überstunden aus dem letzten Quartal möchte ich als freie Tage nehmen, geht das?;Time & Absence
+T00269;2025-12-28;Chat;Mitte;Sprachkurs beantragen;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00290;2025-02-02;Telefonnotiz;Süd;Sprachkurs beantragen;Ich möchte mich für die Schulung im März anmelden, ist noch ein Platz frei?;Learning & Development
+T00455;2025-08-31;E-Mail;Nord;Neue Zugangskarte beantragen;Der Drucker in unserer Filiale in Nord ist seit Tagen defekt.;Workplace & IT Support
+T00099;2025-10-08;Mitarbeiterportal;West;Kinderzulage beantragen;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00359;2025-08-20;E-Mail;Zentrale;Fehler in Personalstammdaten;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00041;2025-08-11;Telefonnotiz;Mitte;Frage zur Gleitzeit;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00163;2025-10-18;Chat;Mitte;Frage zum Einstellungsprozess;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00147;2025-04-08;E-Mail;West;Kinderzulage beantragen;Auf der Abrechnung Juni stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00440;2025-04-09;Telefonnotiz;Zentrale;Zugang zum Mitarbeiterportal fehlt;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00453;2025-05-10;E-Mail;Nord;Software-Lizenz beantragen;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00444;2025-09-03;E-Mail;West;Drucker in der Filiale defekt;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00156;2025-01-17;Telefonnotiz;Süd;Steuerklasse ändern;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00430;2025-10-18;Telefonnotiz;Süd;Drucker in der Filiale defekt;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00080;2025-10-05;E-Mail;Zentrale;Frage zur betrieblichen Altersvorsorge;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00295;2025-11-06;Telefonnotiz;Mitte;Mentoring-Programm;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00029;2025-03-16;E-Mail;Nord;Krankschreibung nachreichen;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00042;2025-05-13;Mitarbeiterportal;Nord;Abwesenheit im August;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00373;2025-10-14;Mitarbeiterportal;Nord;Arbeitszeugnis anfordern;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00389;2025-08-17;Mitarbeiterportal;Mitte;Bescheinigung für Kindergeldantrag;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00023;2025-03-24;E-Mail;Zentrale;Krankschreibung nachreichen;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00370;2025-05-27;Mitarbeiterportal;Süd;Arbeitszeugnis anfordern;Für den Kindergeldantrag brauche ich eine Arbeitgeberbescheinigung.;Employee Data & Documents
+T00110;2025-06-02;E-Mail;West;Steuerklasse ändern;In meiner Abrechnung für Januar fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00480;2025-11-30;E-Mail;West;Neue IBAN für Spesenabrechnung;Meine Kontoverbindung hat sich geändert, betrifft das auch die Erstattung meiner Reisekosten?;Employee Data & Documents
+T00275;2025-10-21;E-Mail;Zentrale;Kostenübernahme Fortbildung;Ich möchte mich für die Schulung im März anmelden, ist noch ein Platz frei?;Learning & Development
+T00058;2025-10-17;E-Mail;Mitte;Elternzeit anmelden;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00352;2025-08-06;Telefonnotiz;Mitte;Adressänderung mitteilen;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00063;2025-12-30;Mitarbeiterportal;West;Sonderurlaub beantragen;Ich brauche für 19 Sonderurlaub, meine Schwester heiratet an diesem Tag.;Time & Absence
+T00112;2025-02-03;Telefonnotiz;Zentrale;Steuerklasse ändern;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00085;2025-11-05;E-Mail;Zentrale;Abrechnung Fahrtkosten;Auf der Abrechnung Mai stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00355;2025-02-23;E-Mail;Zentrale;Kopie des Arbeitsvertrags;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00356;2025-05-16;Telefonnotiz;Mitte;Gehaltsbescheinigung benötigt;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00139;2025-01-13;Mitarbeiterportal;Ost;Kinderzulage beantragen;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00180;2025-07-14;Mitarbeiterportal;Mitte;Einarbeitungsplan erster Monat;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00130;2025-04-26;Mitarbeiterportal;Ost;Vermögenswirksame Leistungen;Auf der Abrechnung September stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00174;2025-04-24;Mitarbeiterportal;Süd;Vertragsunterlagen fehlen;Wie lange dauert bei uns die Probezeit, und wann findet das Feedbackgespräch statt?;Recruiting & Onboarding
+T00097;2025-06-04;Telefonnotiz;West;Fehler in der Lohnabrechnung;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00188;2025-10-24;E-Mail;Zentrale;Vertragsunterlagen fehlen;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00436;2025-11-21;Telefonnotiz;West;Neue Zugangskarte beantragen;Ich habe als neue Mitarbeiterin noch keinen Zugriff auf das interne HR-System.;Workplace & IT Support
+T00142;2025-06-02;Chat;Nord;Nachzahlung Überstunden;Meine Steuerklasse hat sich geändert, wo trage ich das ein?;Payroll & Benefits
+T00443;2025-02-20;Telefonnotiz;Nord;VPN-Zugang funktioniert nicht;Mein E-Mail-Postfach ist voll, ich bekomme keine neuen Nachrichten mehr.;Workplace & IT Support
+T00361;2025-10-31;Telefonnotiz;Zentrale;Bescheinigung für Kindergeldantrag;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00205;2025-11-14;Mitarbeiterportal;Süd;Zusage noch nicht erhalten;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00296;2025-05-11;Mitarbeiterportal;Mitte;Zertifikat für Kurs anfordern;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00207;2025-05-13;Telefonnotiz;West;Einarbeitungsplan erster Monat;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00309;2025-02-25;Chat;Zentrale;Zertifikat für Kurs anfordern;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00229;2025-09-20;E-Mail;Zentrale;Frage zum Einstellungsprozess;Wie lange dauert bei uns die Probezeit, und wann findet das Feedbackgespräch statt?;Recruiting & Onboarding
+T00169;2025-11-14;Telefonnotiz;Mitte;Vertragsunterlagen fehlen;Für meine neue Stelle in Mitte fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00082;2025-02-26;Mitarbeiterportal;West;Vermögenswirksame Leistungen;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00331;2025-04-19;E-Mail;Ost;Änderung Notfallkontakt;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00329;2025-11-27;Chat;Ost;Namensänderung nach Heirat;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00365;2025-09-11;Mitarbeiterportal;West;Änderung Notfallkontakt;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00415;2025-01-04;E-Mail;Nord;Zugang zum Mitarbeiterportal fehlt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00260;2025-01-05;Mitarbeiterportal;Mitte;Mentoring-Programm;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00369;2025-06-25;Chat;Zentrale;Fehler in Personalstammdaten;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00285;2025-06-28;Telefonnotiz;Zentrale;Seminar stornieren;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00054;2025-08-21;Telefonnotiz;Süd;Urlaubsantrag August;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00301;2025-07-30;Telefonnotiz;West;Frage zu internen Trainings;Ich möchte mich für die Schulung im August anmelden, ist noch ein Platz frei?;Learning & Development
+T00140;2025-11-12;Mitarbeiterportal;Süd;Vermögenswirksame Leistungen;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00338;2025-05-29;Telefonnotiz;Süd;Adressänderung mitteilen;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00272;2025-01-01;Telefonnotiz;Süd;Kostenübernahme Fortbildung;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00067;2025-10-16;E-Mail;Mitte;Urlaubstage übertragen;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00402;2025-05-11;Mitarbeiterportal;Mitte;Laptop defekt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00250;2025-02-05;Telefonnotiz;Süd;Sprachkurs beantragen;Wird die Prüfungsgebühr für meine Zertifizierung von greenmarkt übernommen?;Learning & Development
+T00282;2025-08-18;Telefonnotiz;Süd;Fortbildung genehmigen lassen;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00281;2025-06-01;Chat;Zentrale;Zertifikat für Kurs anfordern;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00100;2025-01-26;E-Mail;Mitte;Frage zur Gehaltsabrechnung April;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00417;2025-03-27;Chat;Nord;E-Mail-Postfach voll;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00149;2025-05-21;E-Mail;Mitte;Frage zu Sozialleistungen;Meine Fahrtkosten für März wurden noch nicht erstattet.;Payroll & Benefits
+T00016;2025-01-23;Mitarbeiterportal;Ost;Urlaubsantrag November;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00164;2025-03-26;Chat;Mitte;Unterlagen für neue Stelle;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00387;2025-11-09;Chat;Ost;Gehaltsbescheinigung benötigt;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00047;2025-10-02;Telefonnotiz;Mitte;Krankmeldung;Ich brauche für 16 Sonderurlaub, meine Schwester heiratet an diesem Tag.;Time & Absence
+T00087;2025-08-02;Mitarbeiterportal;Süd;Abrechnung Fahrtkosten;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00038;2025-11-25;Telefonnotiz;Süd;Elternzeit anmelden;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00404;2025-09-16;Mitarbeiterportal;West;Laptop defekt;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00376;2025-06-03;Chat;Nord;Arbeitszeugnis anfordern;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00173;2025-07-30;E-Mail;Süd;Vertragsunterlagen fehlen;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00074;2025-05-20;Chat;Zentrale;Urlaubstage übertragen;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00268;2025-06-13;Telefonnotiz;Ost;Zertifikat für Kurs anfordern;Ich möchte mich für die Schulung im April anmelden, ist noch ein Platz frei?;Learning & Development
+T00105;2025-08-31;Telefonnotiz;Ost;Nachzahlung Überstunden;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00203;2025-11-09;Chat;Mitte;Frage zur Probezeit;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00246;2025-01-01;E-Mail;West;Zertifikat für Kurs anfordern;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00017;2025-06-20;Telefonnotiz;Zentrale;Abwesenheit im September;Ich möchte vom 26.07. bis 28.07. Urlaub nehmen. Passt das im System?;Time & Absence
+T00304;2025-09-02;Mitarbeiterportal;Süd;Frage zu internen Trainings;Ich muss die Schulung am 8.07. leider absagen, wie storniere ich das?;Learning & Development
+T00299;2025-07-16;Telefonnotiz;Mitte;Frage zum Weiterbildungsbudget;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00089;2025-12-12;Mitarbeiterportal;Ost;Frage zu Sozialleistungen;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00371;2025-10-16;Chat;Ost;Bescheinigung für Kindergeldantrag;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00141;2025-04-03;Mitarbeiterportal;Süd;Vermögenswirksame Leistungen;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00195;2025-11-15;Chat;Ost;Unterlagen für neue Stelle;Für meine neue Stelle in Ost fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00103;2025-10-17;Chat;Zentrale;Frage zur Gehaltsabrechnung Februar;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00247;2025-05-13;Mitarbeiterportal;Süd;Seminar stornieren;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00175;2025-08-29;Mitarbeiterportal;West;Frage zum Einstellungsprozess;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00171;2025-07-06;E-Mail;Süd;Frage zum Bewerbungsstatus;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00236;2025-04-03;Telefonnotiz;Ost;Frage zu internen Trainings;Ich möchte mich für die Schulung im August anmelden, ist noch ein Platz frei?;Learning & Development
+T00158;2025-02-24;E-Mail;West;Frage zur Probezeit;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00071;2025-10-05;Telefonnotiz;Zentrale;Abwesenheit im Februar;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00134;2025-12-23;Chat;West;Kinderzulage beantragen;Meine Steuerklasse hat sich geändert, wo trage ich das ein?;Payroll & Benefits
+T00274;2025-11-20;Telefonnotiz;Mitte;Weiterbildung außerhalb der Arbeitszeit;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00486;2025-03-10;Chat;Nord;Doppelte Abrechnung nach Versetzung;Nach meiner Versetzung in eine andere Filiale wurde mein Gehalt diesen Monat doppelt überwiesen.;Payroll & Benefits
+T00364;2025-11-27;Mitarbeiterportal;Süd;Kontoverbindung ändern;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00213;2025-02-01;Mitarbeiterportal;Zentrale;Starttermin verschieben;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00302;2025-03-12;Mitarbeiterportal;Süd;Fortbildung genehmigen lassen;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00460;2025-12-28;Chat;Zentrale;Neue Zugangskarte beantragen;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00334;2025-10-05;Telefonnotiz;Nord;Bescheinigung für Kindergeldantrag;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00339;2025-02-15;Telefonnotiz;Süd;Änderung Notfallkontakt;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00223;2025-07-10;Telefonnotiz;Ost;Unterlagen für neue Stelle;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00019;2025-07-11;Mitarbeiterportal;Zentrale;Frage zu Resturlaub;Meine Überstunden aus dem letzten Quartal möchte ich als freie Tage nehmen, geht das?;Time & Absence
+T00178;2025-08-01;Mitarbeiterportal;West;Referenzschreiben angefordert;Für meine neue Stelle in West fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00378;2025-09-07;Mitarbeiterportal;West;Fehler in Personalstammdaten;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00021;2025-01-02;Chat;Ost;Elternzeit anmelden;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00056;2025-05-05;Mitarbeiterportal;Mitte;Urlaubstage übertragen;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00278;2025-07-17;Chat;Ost;Seminar stornieren;Ich interessiere mich für das Mentoring-Programm, wie kann ich mich dafür bewerben?;Learning & Development
+T00413;2025-12-28;E-Mail;West;Laptop defekt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00353;2025-05-21;Chat;Süd;Meldebescheinigung zur Sozialversicherung;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00035;2025-07-26;E-Mail;West;Urlaubsantrag September;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00182;2025-08-19;Telefonnotiz;Zentrale;Einarbeitungsplan erster Monat;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00185;2025-08-01;Mitarbeiterportal;Zentrale;Frage zum Bewerbungsstatus;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00151;2025-04-21;Chat;West;Vermögenswirksame Leistungen;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00208;2025-10-09;Mitarbeiterportal;Mitte;Starttermin verschieben;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00407;2025-09-23;Mitarbeiterportal;Süd;Zugang zum Mitarbeiterportal fehlt;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00241;2025-08-16;E-Mail;Nord;Frage zu internen Trainings;Ich möchte mich für die Schulung im September anmelden, ist noch ein Platz frei?;Learning & Development
+T00362;2025-08-30;E-Mail;Nord;Meldebescheinigung zur Sozialversicherung;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00314;2025-09-18;Mitarbeiterportal;Süd;Adressänderung mitteilen;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00098;2025-10-17;Telefonnotiz;Mitte;Frage zu Sozialleistungen;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00388;2025-02-26;Telefonnotiz;Mitte;Bescheinigung für Kindergeldantrag;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00421;2025-12-08;Chat;West;Neue Zugangskarte beantragen;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00155;2025-03-15;Chat;Mitte;Bonuszahlung nicht erhalten;In meiner Abrechnung für April fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00123;2025-10-21;Mitarbeiterportal;Ost;Frage zur Gehaltsabrechnung November;Auf der Abrechnung Oktober stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00114;2025-04-25;Telefonnotiz;Süd;Steuerklasse ändern;Meine Steuerklasse hat sich geändert, wo trage ich das ein?;Payroll & Benefits
+T00397;2025-04-19;E-Mail;West;VPN-Zugang funktioniert nicht;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00325;2025-03-13;Chat;Mitte;Bescheinigung für Kindergeldantrag;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00172;2025-08-25;E-Mail;Ost;Einarbeitungsplan erster Monat;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00109;2025-09-11;Chat;Mitte;Frage zu Sozialleistungen;In meiner Abrechnung für April fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00079;2025-07-23;E-Mail;Ost;Abrechnung Fahrtkosten;In meiner Abrechnung für Mai fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00095;2025-08-21;Telefonnotiz;Nord;Frage zur betrieblichen Altersvorsorge;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00062;2025-02-10;Mitarbeiterportal;Süd;Frage zur Gleitzeit;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00284;2025-10-17;Mitarbeiterportal;Zentrale;Sprachkurs beantragen;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00126;2025-10-01;Mitarbeiterportal;West;Nachzahlung Überstunden;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00383;2025-05-03;E-Mail;Mitte;Fehler in Personalstammdaten;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00303;2025-06-15;Mitarbeiterportal;Ost;Fortbildung genehmigen lassen;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00474;2025-09-29;Telefonnotiz;Ost;Reisekosten Schulung;Für die externe Schulung letzte Woche sind mir Reisekosten entstanden, wie reiche ich die ein?;Learning & Development
+T00092;2025-09-05;Mitarbeiterportal;West;Fehler in der Lohnabrechnung;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00468;2025-10-08;Chat;Ost;Neue Zugangskarte beantragen;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00411;2025-03-11;Mitarbeiterportal;Nord;Software-Lizenz beantragen;Ich habe als neue Mitarbeiterin noch keinen Zugriff auf das interne HR-System.;Workplace & IT Support
+T00271;2025-09-13;E-Mail;Ost;Zertifikat für Kurs anfordern;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00485;2025-02-04;Chat;Nord;Zertifikat nicht im System hinterlegt;Mein Zertifikat aus der Schulung letzten Monat taucht in meiner Personalakte nicht auf.;Learning & Development
+T00427;2025-08-13;E-Mail;Süd;Laptop defekt;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00265;2025-12-04;Chat;West;Frage zum Weiterbildungsbudget;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00400;2025-09-29;E-Mail;Zentrale;Zugang zum Mitarbeiterportal fehlt;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00025;2025-12-24;E-Mail;Zentrale;Sonderurlaub beantragen;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00315;2025-12-21;Mitarbeiterportal;Süd;Gehaltsbescheinigung benötigt;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00343;2025-07-27;Chat;West;Namensänderung nach Heirat;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00488;2025-10-06;Telefonnotiz;West;Krankenrückkehrgespräch Termin;Ich wurde zu einem Rückkehrgespräch nach längerer Krankheit eingeladen, wollte den Termin aber verschieben.;Time & Absence
+T00127;2025-07-31;Chat;Nord;Bonuszahlung nicht erhalten;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00398;2025-01-13;Chat;Zentrale;Zugriff auf HR-System fehlt;Ich habe als neue Mitarbeiterin noch keinen Zugriff auf das interne HR-System.;Workplace & IT Support
+T00414;2025-09-10;E-Mail;Nord;Zugang zum Mitarbeiterportal fehlt;Der Drucker in unserer Filiale in Nord ist seit Tagen defekt.;Workplace & IT Support
+T00179;2025-01-20;Mitarbeiterportal;Mitte;Referenzschreiben angefordert;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00423;2025-08-17;Telefonnotiz;Mitte;E-Mail-Postfach voll;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00366;2025-06-18;Chat;Ost;Kopie des Arbeitsvertrags;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00224;2025-10-29;Mitarbeiterportal;Zentrale;Referenzschreiben angefordert;Für meine neue Stelle in Zentrale fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00345;2025-09-08;Chat;Zentrale;Bescheinigung für Kindergeldantrag;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00094;2025-03-31;E-Mail;Mitte;Abrechnung Fahrtkosten;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00070;2025-07-07;E-Mail;Zentrale;Elternzeit anmelden;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00037;2025-08-11;E-Mail;Ost;Überstunden abbauen;Für den Umzug am 12.03. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00161;2025-01-11;Telefonnotiz;Ost;Zusage noch nicht erhalten;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00012;2025-05-11;E-Mail;Ost;Abwesenheit im September;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00145;2025-06-17;Telefonnotiz;West;Nachzahlung Überstunden;In meiner Abrechnung für Dezember fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00347;2025-09-29;Chat;Nord;Fehler in Personalstammdaten;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00128;2025-01-27;Telefonnotiz;Ost;Steuerklasse ändern;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00279;2025-06-14;E-Mail;Ost;Anmeldung Schulung März;Ich muss die Schulung am 8.07. leider absagen, wie storniere ich das?;Learning & Development
+T00010;2025-08-07;Mitarbeiterportal;Zentrale;Krankschreibung nachreichen;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00479;2025-11-25;Telefonnotiz;Mitte;Bonus nach Weiterbildung;Gibt es einen finanziellen Bonus, wenn ich eine von greenmarkt geförderte Zertifizierung erfolgreich abschließe?;Learning & Development
+T00177;2025-12-17;Telefonnotiz;Zentrale;Starttermin verschieben;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00232;2025-06-25;Mitarbeiterportal;Ost;Vertragsunterlagen fehlen;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00211;2025-06-21;Chat;West;Vertragsunterlagen fehlen;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00129;2025-03-02;Chat;Zentrale;Abrechnung Fahrtkosten;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00144;2025-12-02;E-Mail;Zentrale;Nachzahlung Überstunden;Auf der Abrechnung Dezember stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00242;2025-08-06;Chat;Zentrale;Seminar stornieren;Ich möchte mich für die Schulung im April anmelden, ist noch ein Platz frei?;Learning & Development
+T00008;2025-12-10;Telefonnotiz;Mitte;Krankschreibung nachreichen;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00255;2025-03-27;E-Mail;Mitte;Frage zu internen Trainings;Ich möchte mich für die Schulung im September anmelden, ist noch ein Platz frei?;Learning & Development
+T00363;2025-05-20;E-Mail;Ost;Gehaltsbescheinigung benötigt;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00328;2025-05-10;Mitarbeiterportal;Zentrale;Arbeitszeugnis anfordern;Für den Kindergeldantrag brauche ich eine Arbeitgeberbescheinigung.;Employee Data & Documents
+T00009;2025-07-05;Chat;Mitte;Krankschreibung nachreichen;Ich möchte vom 7.09. bis 12.09. Urlaub nehmen. Passt das im System?;Time & Absence
+T00157;2025-09-14;Mitarbeiterportal;West;Frage zum Einstellungsprozess;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00028;2025-04-24;Chat;Ost;Urlaubstage übertragen;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00267;2025-02-07;Chat;Mitte;Anmeldung Schulung November;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00065;2025-11-11;Chat;West;Urlaubsantrag November;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00256;2025-07-17;E-Mail;Mitte;Mentoring-Programm;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00311;2025-08-02;Mitarbeiterportal;Nord;Frage zu internen Trainings;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00154;2025-10-02;Chat;West;Nachzahlung Überstunden;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00049;2025-04-22;Telefonnotiz;Zentrale;Frage zu Resturlaub;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00209;2025-01-20;E-Mail;Mitte;Frage zum Bewerbungsstatus;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00288;2025-11-18;Mitarbeiterportal;Zentrale;Seminar stornieren;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00002;2025-10-26;Mitarbeiterportal;Zentrale;Überstunden abbauen;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00270;2025-07-01;E-Mail;Mitte;Sprachkurs beantragen;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00266;2025-11-30;E-Mail;Ost;Seminar stornieren;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00320;2025-01-26;E-Mail;Süd;Arbeitszeugnis anfordern;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00327;2025-12-05;E-Mail;Süd;Adressänderung mitteilen;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00096;2025-01-28;Telefonnotiz;Süd;Fehler in der Lohnabrechnung;Auf der Abrechnung März stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00451;2025-09-01;Chat;West;Passwort zurücksetzen;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00478;2025-12-24;Chat;Mitte;Urlaubsanspruch bei Neueinstellung;Ich bin erst seit zwei Monaten dabei, wie viele Urlaubstage stehen mir dieses Jahr anteilig zu?;Time & Absence
+T00386;2025-11-10;Chat;Ost;Gehaltsbescheinigung benötigt;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00117;2025-08-21;E-Mail;West;Kinderzulage beantragen;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00046;2025-04-19;E-Mail;Ost;Krankschreibung nachreichen;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00162;2025-04-06;E-Mail;Süd;Frage zum Einstellungsprozess;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00377;2025-04-09;Mitarbeiterportal;Nord;Fehler in Personalstammdaten;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00118;2025-02-14;E-Mail;Mitte;Bonuszahlung nicht erhalten;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00289;2025-01-29;Mitarbeiterportal;Nord;Fortbildung genehmigen lassen;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00078;2025-01-21;Chat;Mitte;Elternzeit anmelden;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00405;2025-03-24;Telefonnotiz;West;Zugang zum Mitarbeiterportal fehlt;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00064;2025-07-07;E-Mail;Zentrale;Krankmeldung;Ich möchte vom 11.03. bis 18.03. Urlaub nehmen. Passt das im System?;Time & Absence
+T00385;2025-07-30;Mitarbeiterportal;Ost;Meldebescheinigung zur Sozialversicherung;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00381;2025-02-09;Chat;Nord;Fehler in Personalstammdaten;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00231;2025-07-10;Chat;West;Frage zum Bewerbungsstatus;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00298;2025-07-31;E-Mail;Mitte;Weiterbildung außerhalb der Arbeitszeit;Ich möchte mich für die Schulung im November anmelden, ist noch ein Platz frei?;Learning & Development
+T00187;2025-04-23;Chat;Zentrale;Vertragsunterlagen fehlen;Kann mein Starttermin um zwei Wochen nach hinten verschoben werden?;Recruiting & Onboarding
+T00335;2025-09-26;Telefonnotiz;West;Gehaltsbescheinigung benötigt;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00200;2025-05-27;E-Mail;Süd;Einarbeitungsplan erster Monat;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00337;2025-08-22;Chat;Süd;Kontoverbindung ändern;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00122;2025-07-21;Chat;Süd;Frage zu Sozialleistungen;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00457;2025-10-26;Chat;Süd;Zugang zum Mitarbeiterportal fehlt;Der Drucker in unserer Filiale in Süd ist seit Tagen defekt.;Workplace & IT Support
+T00422;2025-04-25;E-Mail;Ost;Zugriff auf HR-System fehlt;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00308;2025-11-06;Telefonnotiz;West;Mentoring-Programm;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00450;2025-09-12;Chat;West;E-Mail-Postfach voll;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00159;2025-12-05;Telefonnotiz;Mitte;Starttermin verschieben;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00086;2025-11-10;Telefonnotiz;Mitte;Nachzahlung Überstunden;Auf der Abrechnung Mai stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00226;2025-07-05;Mitarbeiterportal;Ost;Onboarding-Plan erhalten;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00263;2025-12-10;Mitarbeiterportal;Nord;Fortbildung genehmigen lassen;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00332;2025-01-02;Telefonnotiz;Mitte;Adressänderung mitteilen;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00476;2025-01-17;Telefonnotiz;West;Onboarding-Zugänge fehlen;Ich bin seit Montag neu im Team, habe aber noch keinen Zugang zum Mitarbeiterportal erhalten.;Workplace & IT Support
+T00077;2025-01-24;Chat;West;Krankschreibung nachreichen;Wie melde ich Elternzeit korrekt an, und bis wann muss der Antrag spätestens vorliegen?;Time & Absence
+T00382;2025-05-29;Chat;West;Arbeitszeugnis anfordern;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00368;2025-02-04;E-Mail;Ost;Kontoverbindung ändern;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00088;2025-07-27;Telefonnotiz;West;Bonuszahlung nicht erhalten;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00492;2025-07-01;Mitarbeiterportal;Nord;Onboarding-Schulungstermin;Wann findet die Einführungsschulung für neue Mitarbeitende diesen Monat statt?;Recruiting & Onboarding
+T00183;2025-07-09;Telefonnotiz;Süd;Zusage noch nicht erhalten;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00106;2025-02-22;E-Mail;Ost;Frage zu Sozialleistungen;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00425;2025-04-20;Chat;Mitte;Software-Lizenz beantragen;Der Drucker in unserer Filiale in Mitte ist seit Tagen defekt.;Workplace & IT Support
+T00050;2025-11-13;Mitarbeiterportal;Mitte;Abwesenheit im März;Ich möchte vom 12.11. bis 14.11. Urlaub nehmen. Passt das im System?;Time & Absence
+T00374;2025-02-27;Mitarbeiterportal;Mitte;Bescheinigung für Kindergeldantrag;Mein Notfallkontakt hat sich geändert, wie aktualisiere ich das?;Employee Data & Documents
+T00006;2025-12-29;E-Mail;Zentrale;Frage zur Gleitzeit;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00018;2025-10-21;E-Mail;Ost;Abwesenheit im Oktober;Ich möchte vom 1.05. bis 8.05. Urlaub nehmen. Passt das im System?;Time & Absence
+T00235;2025-06-11;Chat;Zentrale;Seminar stornieren;Für eine externe Fortbildung brauche ich vorab eine Genehmigung meiner Führungskraft.;Learning & Development
+T00390;2025-04-24;Chat;West;Arbeitszeugnis anfordern;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00107;2025-12-28;Mitarbeiterportal;Süd;Frage zu Sozialleistungen;Auf der Abrechnung Dezember stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00135;2025-12-25;Telefonnotiz;Ost;Steuerklasse ändern;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00396;2025-03-14;Chat;Mitte;Neue Zugangskarte beantragen;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00227;2025-08-14;Chat;West;Frage zum Bewerbungsstatus;Für meine neue Stelle in West fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00215;2025-04-01;Telefonnotiz;Süd;Zusage noch nicht erhalten;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00191;2025-07-25;Mitarbeiterportal;Nord;Onboarding-Plan erhalten;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00432;2025-06-02;E-Mail;Nord;Passwort zurücksetzen;Der Drucker in unserer Filiale in Nord ist seit Tagen defekt.;Workplace & IT Support
+T00321;2025-01-28;E-Mail;Süd;Namensänderung nach Heirat;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00283;2025-03-22;Telefonnotiz;Süd;Mentoring-Programm;Ich habe den internen Excel-Kurs abgeschlossen und würde gerne ein Zertifikat dafür bekommen.;Learning & Development
+T00030;2025-09-30;Chat;Nord;Abwesenheit im November;Für den Umzug am 22.02. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00170;2025-02-12;E-Mail;Zentrale;Frage zum Einstellungsprozess;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00181;2025-12-24;E-Mail;West;Einarbeitungsplan erster Monat;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00101;2025-03-05;Telefonnotiz;West;Kinderzulage beantragen;Der Bonus, der laut Zielvereinbarung fällig war, ist auf meinem Konto nicht angekommen.;Payroll & Benefits
+T00198;2025-10-08;E-Mail;Ost;Vertragsunterlagen fehlen;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00210;2025-07-09;Mitarbeiterportal;West;Vertragsunterlagen fehlen;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00136;2025-04-02;E-Mail;Mitte;Vermögenswirksame Leistungen;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00462;2025-09-12;Chat;Zentrale;Zugang zum Mitarbeiterportal fehlt;Ich habe als neue Mitarbeiterin noch keinen Zugriff auf das interne HR-System.;Workplace & IT Support
+T00420;2025-10-26;Chat;West;Zugriff auf HR-System fehlt;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00199;2025-12-08;Telefonnotiz;Ost;Onboarding-Plan erhalten;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00167;2025-12-23;Telefonnotiz;Süd;Vertragsunterlagen fehlen;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00379;2025-12-07;E-Mail;Zentrale;Namensänderung nach Heirat;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00137;2025-07-05;Mitarbeiterportal;West;Vermögenswirksame Leistungen;Meine Fahrtkosten für März wurden noch nicht erstattet.;Payroll & Benefits
+T00286;2025-08-21;Telefonnotiz;Zentrale;Anmeldung Schulung April;Ich muss die Schulung am 13.05. leider absagen, wie storniere ich das?;Learning & Development
+T00336;2025-06-10;Telefonnotiz;Süd;Arbeitszeugnis anfordern;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00132;2025-09-21;E-Mail;Nord;Vermögenswirksame Leistungen;Wie hoch ist der Arbeitgeberzuschuss zur betrieblichen Altersvorsorge aktuell?;Payroll & Benefits
+T00040;2025-10-30;Telefonnotiz;Mitte;Sonderurlaub beantragen;Ich brauche für 21 Sonderurlaub, meine Schwester heiratet an diesem Tag.;Time & Absence
+T00216;2025-08-23;Mitarbeiterportal;West;Frage zum Bewerbungsstatus;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00044;2025-03-01;Mitarbeiterportal;Ost;Krankschreibung nachreichen;Meine Überstunden aus dem letzten Quartal möchte ich als freie Tage nehmen, geht das?;Time & Absence
+T00055;2025-03-09;Telefonnotiz;Mitte;Frage zur Gleitzeit;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00466;2025-02-02;Telefonnotiz;Nord;Zugang zum Mitarbeiterportal fehlt;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00300;2025-07-21;Chat;West;Fortbildung genehmigen lassen;Wird die Prüfungsgebühr für meine Zertifizierung von greenmarkt übernommen?;Learning & Development
+T00447;2025-11-18;Mitarbeiterportal;Zentrale;Diensthandy beantragen;Mein E-Mail-Postfach ist voll, ich bekomme keine neuen Nachrichten mehr.;Workplace & IT Support
+T00305;2025-06-02;Chat;West;Anmeldung Schulung April;Wird die Prüfungsgebühr für meine Zertifizierung von greenmarkt übernommen?;Learning & Development
+T00036;2025-06-16;Mitarbeiterportal;Nord;Sonderurlaub beantragen;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00316;2025-08-21;Telefonnotiz;Zentrale;Meldebescheinigung zur Sozialversicherung;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00310;2025-07-29;E-Mail;Zentrale;Kostenübernahme Fortbildung;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00277;2025-11-07;Telefonnotiz;Süd;Fortbildung genehmigen lassen;Ich möchte mich für die Schulung im August anmelden, ist noch ein Platz frei?;Learning & Development
+T00125;2025-10-24;Mitarbeiterportal;Süd;Frage zu Sozialleistungen;In meiner Abrechnung für April fehlt die Zulage, die mir eigentlich zusteht.;Payroll & Benefits
+T00143;2025-02-17;E-Mail;Mitte;Kinderzulage beantragen;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00111;2025-04-12;Mitarbeiterportal;Ost;Bonuszahlung nicht erhalten;Meine Fahrtkosten für Januar wurden noch nicht erstattet.;Payroll & Benefits
+T00324;2025-11-22;E-Mail;Zentrale;Meldebescheinigung zur Sozialversicherung;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00333;2025-03-20;Mitarbeiterportal;Ost;Kopie des Arbeitsvertrags;Ich habe geheiratet und meinen Namen geändert, wo trage ich das aktuelle System ein?;Employee Data & Documents
+T00428;2025-07-08;Mitarbeiterportal;Zentrale;VPN-Zugang funktioniert nicht;Mein E-Mail-Postfach ist voll, ich bekomme keine neuen Nachrichten mehr.;Workplace & IT Support
+T00108;2025-11-23;Chat;Ost;Steuerklasse ändern;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00435;2025-08-27;Mitarbeiterportal;Süd;VPN-Zugang funktioniert nicht;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00013;2025-09-03;E-Mail;Nord;Abwesenheit im Mai;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00273;2025-08-24;Mitarbeiterportal;Ost;Anmeldung Schulung Mai;Übernimmt greenmarkt die Kosten für einen berufsbegleitenden Sprachkurs?;Learning & Development
+T00048;2025-07-03;E-Mail;Ost;Frage zur Gleitzeit;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00204;2025-10-10;E-Mail;Nord;Frage zum Einstellungsprozess;Ich hatte letzte Woche ein Vorstellungsgespräch und wollte fragen, wie der Stand ist.;Recruiting & Onboarding
+T00418;2025-12-21;Telefonnotiz;Zentrale;Zugang zum Mitarbeiterportal fehlt;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00120;2025-07-05;E-Mail;West;Frage zur Gehaltsabrechnung Juni;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00022;2025-12-21;E-Mail;Mitte;Elternzeit anmelden;Für den Umzug am 11.10. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00084;2025-01-27;Telefonnotiz;Ost;Fehler in der Lohnabrechnung;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00131;2025-07-24;E-Mail;West;Fehler in der Lohnabrechnung;Ich würde gerne meine vermögenswirksamen Leistungen anpassen, an wen wende ich mich da?;Payroll & Benefits
+T00472;2025-04-24;Chat;Süd;Fortbildung während Elternzeit;Kann ich während meiner Elternzeit trotzdem an einer internen Schulung teilnehmen?;Learning & Development
+T00330;2025-04-24;Mitarbeiterportal;Zentrale;Meldebescheinigung zur Sozialversicherung;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00230;2025-10-03;Telefonnotiz;Zentrale;Vertragsunterlagen fehlen;Ich brauche ein Zwischenzeugnis für eine interne Bewerbung, an wen wende ich mich?;Recruiting & Onboarding
+T00484;2025-07-03;E-Mail;West;Bescheinigung für neuen Kredit;Ich brauche für einen Kredit eine Bescheinigung über mein unbefristetes Arbeitsverhältnis.;Employee Data & Documents
+T00287;2025-06-19;Chat;Mitte;Weiterbildung außerhalb der Arbeitszeit;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00124;2025-06-28;Chat;Nord;Vermögenswirksame Leistungen;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00034;2025-03-04;E-Mail;Mitte;Elternzeit anmelden;Für den Umzug am 24.01. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00464;2025-02-25;Chat;Zentrale;Passwort zurücksetzen;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00005;2025-06-20;Telefonnotiz;Zentrale;Krankschreibung nachreichen;Ich möchte vom 4.12. bis 9.12. Urlaub nehmen. Passt das im System?;Time & Absence
+T00412;2025-03-26;E-Mail;Mitte;E-Mail-Postfach voll;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00020;2025-11-26;Chat;Zentrale;Krankschreibung nachreichen;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00220;2025-11-21;Telefonnotiz;Zentrale;Zusage noch nicht erhalten;Könnt ihr mir bestätigen, ob meine Bewerbung überhaupt angekommen ist?;Recruiting & Onboarding
+T00380;2025-11-13;Telefonnotiz;Nord;Namensänderung nach Heirat;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00489;2025-08-17;Chat;Zentrale;Elternzeit und Weiterbildungsbudget;Verfällt mein Weiterbildungsbudget, wenn ich dieses Jahr in Elternzeit gehe?;Learning & Development
+T00357;2025-03-06;Mitarbeiterportal;Zentrale;Meldebescheinigung zur Sozialversicherung;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00150;2025-06-21;Chat;West;Steuerklasse ändern;Auf der Abrechnung Juli stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00225;2025-11-21;E-Mail;Mitte;Unterlagen für neue Stelle;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00248;2025-05-04;Telefonnotiz;West;Frage zum Weiterbildungsbudget;Wird die Prüfungsgebühr für meine Zertifizierung von greenmarkt übernommen?;Learning & Development
+T00441;2025-07-26;Chat;Ost;Laptop defekt;Mein Laptop startet seit gestern nicht mehr, ich kann so nicht arbeiten.;Workplace & IT Support
+T00152;2025-04-04;E-Mail;Mitte;Frage zur betrieblichen Altersvorsorge;Ich möchte die Kinderzulage für mein neugeborenes Kind beantragen, welche Unterlagen braucht ihr?;Payroll & Benefits
+T00471;2025-08-11;E-Mail;West;Zugang während Krankheit;Ich bin aktuell krankgeschrieben, brauche aber trotzdem kurz Zugriff aufs Portal um meine Unterlagen hochzuladen.;Workplace & IT Support
+T00318;2025-09-30;E-Mail;Zentrale;Meldebescheinigung zur Sozialversicherung;Meine Bankverbindung hat sich geändert, an wen melde ich die neue IBAN?;Employee Data & Documents
+T00292;2025-06-05;Mitarbeiterportal;Mitte;Seminar stornieren;Ich muss die Schulung am 6.05. leider absagen, wie storniere ich das?;Learning & Development
+T00234;2025-02-14;Mitarbeiterportal;Nord;Vertragsunterlagen fehlen;Für meine neue Stelle in Nord fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00011;2025-08-04;Mitarbeiterportal;Süd;Frage zu Resturlaub;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00280;2025-04-08;E-Mail;Süd;Weiterbildung außerhalb der Arbeitszeit;Wie hoch ist mein persönliches Weiterbildungsbudget für dieses Jahr noch?;Learning & Development
+T00072;2025-04-30;E-Mail;Mitte;Krankmeldung;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00253;2025-10-19;E-Mail;Süd;Fortbildung genehmigen lassen;Ich muss die Schulung am 11.12. leider absagen, wie storniere ich das?;Learning & Development
+T00093;2025-09-15;Telefonnotiz;Mitte;Frage zu Sozialleistungen;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00470;2025-12-14;E-Mail;Ost;Bescheinigung für Elternzeit;Ich brauche für das Elterngeld eine Bescheinigung meines Gehalts der letzten 12 Monate.;Employee Data & Documents
+T00350;2025-08-02;Telefonnotiz;Mitte;Namensänderung nach Heirat;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00416;2025-10-26;E-Mail;Ost;VPN-Zugang funktioniert nicht;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00375;2025-08-24;E-Mail;Mitte;Meldebescheinigung zur Sozialversicherung;Für den Kindergeldantrag brauche ich eine Arbeitgeberbescheinigung.;Employee Data & Documents
+T00401;2025-04-29;E-Mail;Zentrale;Zugriff auf HR-System fehlt;Meine Zugangskarte für die Filiale funktioniert nicht mehr, ich brauche eine neue.;Workplace & IT Support
+T00193;2025-09-24;Telefonnotiz;Mitte;Frage zur Probezeit;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00258;2025-11-01;E-Mail;Süd;Seminar stornieren;Ich muss die Schulung am 9.04. leider absagen, wie storniere ich das?;Learning & Development
+T00473;2025-06-17;Telefonnotiz;Ost;Neuer Vertrag nach Beförderung;Nach meiner Beförderung zur Schichtleitung brauche ich einen neuen Arbeitsvertrag mit den aktuellen Konditionen.;Employee Data & Documents
+T00340;2025-05-12;E-Mail;Mitte;Adressänderung mitteilen;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00481;2025-04-10;Telefonnotiz;Nord;VPN für Homeoffice während Reha;Ich bin nach meiner Reha teilweise im Homeoffice, brauche dafür aber VPN-Zugang.;Workplace & IT Support
+T00196;2025-10-17;Chat;West;Unterlagen für neue Stelle;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00344;2025-10-05;Mitarbeiterportal;Süd;Fehler in Personalstammdaten;In meinen Stammdaten steht noch mein alter Familienstand, könnt ihr das korrigieren?;Employee Data & Documents
+T00138;2025-12-12;E-Mail;Nord;Kinderzulage beantragen;Ich habe Überstunden aus dem letzten Quartal, die ausbezahlt statt abgebaut werden sollen.;Payroll & Benefits
+T00261;2025-07-05;Chat;Nord;Kostenübernahme Fortbildung;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00039;2025-08-17;E-Mail;Nord;Urlaubsantrag November;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00202;2025-03-17;E-Mail;Zentrale;Frage zum Einstellungsprozess;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00459;2025-06-04;Mitarbeiterportal;West;VPN-Zugang funktioniert nicht;Der VPN-Zugang von zu Hause funktioniert bei mir seit dem Update nicht mehr.;Workplace & IT Support
+T00291;2025-11-16;Chat;Nord;Weiterbildung außerhalb der Arbeitszeit;Ich interessiere mich für das Mentoring-Programm, wie kann ich mich dafür bewerben?;Learning & Development
+T00449;2025-12-01;Telefonnotiz;Mitte;Passwort zurücksetzen;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00190;2025-07-21;Chat;Nord;Einarbeitungsplan erster Monat;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00252;2025-12-22;Mitarbeiterportal;Ost;Zertifikat für Kurs anfordern;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00113;2025-03-19;E-Mail;Zentrale;Fehler in der Lohnabrechnung;Meine Steuerklasse hat sich geändert, wo trage ich das ein?;Payroll & Benefits
+T00438;2025-06-16;Telefonnotiz;Zentrale;Drucker in der Filiale defekt;Ich brauche für ein Projekt eine zusätzliche Software-Lizenz, wie beantrage ich die?;Workplace & IT Support
+T00184;2025-09-24;E-Mail;Süd;Frage zur Probezeit;Ich habe die Stelle angenommen, aber meine Vertragsunterlagen noch nicht erhalten.;Recruiting & Onboarding
+T00153;2025-01-13;Chat;Zentrale;Frage zur betrieblichen Altersvorsorge;Ich verstehe eine Position in meiner Gehaltsabrechnung nicht, könnte mir das jemand erklären?;Payroll & Benefits
+T00313;2025-04-07;Telefonnotiz;Nord;Kontoverbindung ändern;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00326;2025-07-01;Telefonnotiz;Nord;Gehaltsbescheinigung benötigt;Für eine neue Wohnung brauche ich eine aktuelle Gehaltsbescheinigung, könnt ihr die ausstellen?;Employee Data & Documents
+T00192;2025-06-21;Mitarbeiterportal;Nord;Unterlagen für neue Stelle;Für meinen ersten Arbeitstag würde ich gerne wissen, wo ich mich melden soll.;Recruiting & Onboarding
+T00045;2025-02-18;E-Mail;Zentrale;Abwesenheit im August;Wie viele Urlaubstage habe ich aktuell noch übrig? Im Portal wird mir ein komischer Wert angezeigt.;Time & Absence
+T00445;2025-06-22;Mitarbeiterportal;Mitte;Drucker in der Filiale defekt;Für meine neue Position bräuchte ich ein Diensthandy, an wen wende ich mich?;Workplace & IT Support
+T00276;2025-05-12;Telefonnotiz;Zentrale;Fortbildung genehmigen lassen;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00007;2025-01-02;Chat;Nord;Frage zu Resturlaub;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00251;2025-09-28;Telefonnotiz;Nord;Kostenübernahme Fortbildung;Kann ich eine Weiterbildung teilweise während der Arbeitszeit besuchen?;Learning & Development
+T00312;2025-05-12;Mitarbeiterportal;West;Seminar stornieren;Gibt es eine Übersicht aller internen Trainings für Führungskräfte?;Learning & Development
+T00076;2025-09-20;Mitarbeiterportal;Zentrale;Krankmeldung;Ich möchte vom 18.11. bis 21.11. Urlaub nehmen. Passt das im System?;Time & Absence
+T00001;2025-04-20;Mitarbeiterportal;Zentrale;Krankschreibung nachreichen;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00429;2025-01-10;Mitarbeiterportal;Mitte;Laptop defekt;Könnt ihr mein Passwort für das HR-System zurücksetzen? Ich bin ausgesperrt.;Workplace & IT Support
+T00392;2025-07-16;Telefonnotiz;Mitte;Zugriff auf HR-System fehlt;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00384;2025-05-20;E-Mail;Ost;Kopie des Arbeitsvertrags;Ich bin umgezogen und möchte meine neue Adresse in den Personalunterlagen ändern lassen.;Employee Data & Documents
+T00433;2025-09-07;E-Mail;Zentrale;Zugang zum Mitarbeiterportal fehlt;Der Drucker in unserer Filiale in Zentrale ist seit Tagen defekt.;Workplace & IT Support
+T00069;2025-07-01;Chat;Süd;Krankmeldung;Ich bin seit heute krankgeschrieben, die Bescheinigung reiche ich in den nächsten Tagen nach.;Time & Absence
+T00168;2025-05-12;E-Mail;Süd;Frage zum Einstellungsprozess;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00393;2025-09-25;Chat;Mitte;Drucker in der Filiale defekt;Der Drucker in unserer Filiale in Mitte ist seit Tagen defekt.;Workplace & IT Support
+T00219;2025-11-25;Mitarbeiterportal;Nord;Starttermin verschieben;Für meine neue Stelle in Nord fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
+T00043;2025-01-10;Mitarbeiterportal;Nord;Elternzeit anmelden;Für den Umzug am 4.05. würde ich gerne einen Tag Sonderurlaub nehmen.;Time & Absence
+T00367;2025-12-05;E-Mail;Nord;Kopie des Arbeitsvertrags;Ich brauche eine Meldebescheinigung zur Sozialversicherung für mein neues Auto-Leasing.;Employee Data & Documents
+T00346;2025-06-05;Telefonnotiz;Nord;Gehaltsbescheinigung benötigt;Ich benötige eine Kopie meines Arbeitsvertrags für die Bank.;Employee Data & Documents
+T00073;2025-05-01;Telefonnotiz;Nord;Elternzeit anmelden;Im Kalender steht mein Urlaub falsch eingetragen, könnt ihr das bitte korrigieren?;Time & Absence
+T00024;2025-11-13;Chat;Süd;Überstunden abbauen;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00399;2025-11-12;Chat;Zentrale;Drucker in der Filiale defekt;Ich habe als neue Mitarbeiterin noch keinen Zugriff auf das interne HR-System.;Workplace & IT Support
+T00186;2025-10-11;Mitarbeiterportal;West;Unterlagen für neue Stelle;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00349;2025-01-25;E-Mail;Süd;Änderung Notfallkontakt;Könnt ihr mir bitte ein qualifiziertes Arbeitszeugnis für meine Unterlagen ausstellen?;Employee Data & Documents
+T00104;2025-09-03;E-Mail;Süd;Kinderzulage beantragen;Auf der Abrechnung Oktober stimmt die Stundenzahl nicht mit meiner Zeiterfassung überein.;Payroll & Benefits
+T00408;2025-05-30;Chat;Mitte;Passwort zurücksetzen;Ich komme seit heute Morgen nicht mehr ins Mitarbeiterportal, das Passwort wird nicht akzeptiert.;Workplace & IT Support
+T00212;2025-04-13;Telefonnotiz;Mitte;Unterlagen für neue Stelle;Ich bin neu im Team und habe noch keinen Einarbeitungsplan bekommen.;Recruiting & Onboarding
+T00068;2025-12-18;Telefonnotiz;Zentrale;Sonderurlaub beantragen;Kann ich meine Resturlaubstage aus 2025 noch ins neue Jahr mitnehmen?;Time & Absence
+T00026;2025-10-31;Mitarbeiterportal;Ost;Überstunden abbauen;Ich war letzte Woche krank, habe die Krankmeldung aber noch nicht hochgeladen. Reicht das noch?;Time & Absence
+T00197;2025-12-30;Mitarbeiterportal;Zentrale;Vertragsunterlagen fehlen;Wie läuft der Onboarding-Tag genau ab, gibt es dazu ein Programm?;Recruiting & Onboarding
+T00176;2025-11-18;Chat;Nord;Frage zur Probezeit;Für meine neue Stelle in Nord fehlt mir noch die Zusage der Filialleitung.;Recruiting & Onboarding
