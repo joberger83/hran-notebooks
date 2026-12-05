@@ -1,0 +1,14 @@
+person_id,funktion,bereich,standort,betriebszugehoerigkeit_jahre,kuendigungsrisiko,an_befragung_teilgenommen,pos_x,pos_y
+E1,Leitung Einkauf,Einkauf,Zentrale,12,0.1,ja,2.5,2.2
+E2,Einkäufer Trockensortiment,Einkauf,Zentrale,4,0.22,ja,3.5,1.0
+E3,Einkäuferin Frische,Einkauf,Zentrale,7,0.15,ja,1.5,1.0
+H1,HR-Referentin,HR,Zentrale,2,0.3,nein,0.3,2.2
+L1,Leitung Logistik,Logistik,Lager,15,0.08,ja,2.5,3.6
+L2,Disponent,Logistik,Lager,1,0.41,ja,1.0,4.6
+N1,Filialleitung Nord,Filiale Nord,Filiale Nord,9,0.18,ja,4.2,3.6
+N2,Stellv. Filialleitung Nord,Filiale Nord,Filiale Nord,3,0.27,ja,3.6,5.0
+N3,Teamleitung Kasse Nord,Filiale Nord,Filiale Nord,5,0.2,ja,5.0,5.0
+BZ,Bezirksleitung,Bezirksleitung,Außendienst,6,0.62,ja,6.0,2.2
+S1,Filialleitung Süd,Filiale Süd,Filiale Süd,8,0.25,ja,7.6,2.2
+S2,Teamleitung Frische Süd,Filiale Süd,Filiale Süd,4,0.33,ja,7.1,3.6
+S3,Teamleitung Kasse Süd,Filiale Süd,Filiale Süd,2,0.38,ja,8.6,3.4

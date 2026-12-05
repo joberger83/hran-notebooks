@@ -1,0 +1,42 @@
+antwort_id,sender_id,empfaenger_id,haeufigkeit,kontakte_pro_monat
+A001,E1,E2,täglich,20
+A002,E2,E1,täglich,20
+A003,E1,E3,täglich,20
+A004,E3,E1,täglich,20
+A005,E2,E3,mehrmals pro Woche,10
+A006,E3,E2,mehrmals pro Woche,10
+A007,L1,L2,täglich,20
+A008,L2,L1,täglich,20
+A009,L1,E1,mehrmals pro Woche,10
+A010,E1,L1,wöchentlich,4
+A011,N1,N2,täglich,20
+A012,N2,N1,täglich,20
+A013,N1,N3,täglich,20
+A014,N3,N1,täglich,20
+A015,N2,N3,täglich,20
+A016,N3,N2,täglich,20
+A017,N1,E1,wöchentlich,4
+A018,E1,N1,wöchentlich,4
+A019,N1,L1,mehrmals pro Woche,10
+A020,L1,N1,wöchentlich,4
+A021,S1,S2,täglich,20
+A022,S2,S1,täglich,20
+A023,S1,S3,täglich,20
+A024,S3,S1,täglich,20
+A025,S2,S3,täglich,20
+A026,S3,S2,täglich,20
+A027,BZ,S1,mehrmals pro Woche,10
+A028,S1,BZ,mehrmals pro Woche,10
+A029,BZ,N1,wöchentlich,4
+A030,N1,BZ,wöchentlich,4
+A031,BZ,E2,wöchentlich,4
+A032,E2,BZ,monatlich,1
+A033,E3,H1,wöchentlich,4
+A034,N1,H1,monatlich,1
+A035,S2,E3,monatlich,1
+A036,E3,S2,seltener,0.5
+A037,L2,N2,monatlich,1
+A038,S3,N3,seltener,0.5
+A039,E1,BZ,monatlich,1
+A040,S1,L1,monatlich,1
+A041,L1,S1,monatlich,1
